@@ -35,7 +35,7 @@
       "updatedAt": "2026-07-22T13:16:49Z",
       "pushedAt": "2026-07-22T13:12:01Z",
       "focusState": "RESTING",
-      "activityScore": 0.395,
+      "activityScore": 0.393,
       "questSource": "none",
       "quests": []
     },
@@ -101,7 +101,7 @@
       "updatedAt": "2026-07-22T13:43:22Z",
       "pushedAt": "2026-07-22T13:41:00Z",
       "focusState": "RESTING",
-      "activityScore": 0.395,
+      "activityScore": 0.393,
       "questSource": "none",
       "quests": []
     },
@@ -178,7 +178,7 @@
       "updatedAt": "2026-07-22T13:37:50Z",
       "pushedAt": "2026-12-06T16:11:45Z",
       "focusState": "NEXT",
-      "activityScore": 0.658,
+      "activityScore": 0.656,
       "questSource": "none",
       "quests": []
     },
@@ -220,7 +220,7 @@
       "updatedAt": "2026-07-22T13:37:23Z",
       "pushedAt": "2026-12-06T21:12:04Z",
       "focusState": "NEXT",
-      "activityScore": 0.704,
+      "activityScore": 0.702,
       "questSource": "none",
       "quests": []
     },
@@ -296,7 +296,7 @@
       "updatedAt": "2026-07-24T12:01:47Z",
       "pushedAt": "2026-07-22T13:04:59Z",
       "focusState": "RESTING",
-      "activityScore": 0.44,
+      "activityScore": 0.438,
       "questSource": "none",
       "quests": []
     },
@@ -329,7 +329,7 @@
       "updatedAt": "2026-04-01T18:22:12Z",
       "pushedAt": "2026-04-01T18:22:08Z",
       "focusState": "RESTING",
-      "activityScore": 0.181,
+      "activityScore": 0.179,
       "questSource": "none",
       "quests": []
     },
@@ -360,7 +360,7 @@
       "updatedAt": "2026-07-13T08:51:50Z",
       "pushedAt": "2026-07-13T08:51:22Z",
       "focusState": "RESTING",
-      "activityScore": 0.377,
+      "activityScore": 0.376,
       "questSource": "none",
       "quests": []
     },
@@ -393,7 +393,7 @@
       "updatedAt": "2026-11-13T14:14:21Z",
       "pushedAt": "2026-12-03T07:29:47Z",
       "focusState": "NEXT",
-      "activityScore": 0.652,
+      "activityScore": 0.65,
       "questSource": "none",
       "quests": []
     },
@@ -436,7 +436,7 @@
       "updatedAt": "2026-07-22T13:36:57Z",
       "pushedAt": "2026-07-22T13:05:42Z",
       "focusState": "RESTING",
-      "activityScore": 0.395,
+      "activityScore": 0.393,
       "questSource": "none",
       "quests": []
     },
@@ -471,7 +471,7 @@
       "updatedAt": "2026-07-27T00:17:22Z",
       "pushedAt": "2026-07-27T00:17:18Z",
       "focusState": "RESTING",
-      "activityScore": 0.404,
+      "activityScore": 0.402,
       "questSource": "none",
       "quests": []
     },
@@ -506,7 +506,7 @@
       "updatedAt": "2026-10-22T08:32:44Z",
       "pushedAt": "2026-12-27T19:04:53Z",
       "focusState": "NOW",
-      "activityScore": 0.699,
+      "activityScore": 0.697,
       "questSource": "none",
       "quests": []
     },
@@ -537,7 +537,7 @@
       "updatedAt": "2026-02-11T10:52:49Z",
       "pushedAt": "2026-01-30T22:54:40Z",
       "focusState": "RESTING",
-      "activityScore": 0.064,
+      "activityScore": 0.062,
       "questSource": "none",
       "quests": []
     },
@@ -571,7 +571,7 @@
       "updatedAt": "2026-06-06T14:08:04Z",
       "pushedAt": "2026-06-06T14:08:00Z",
       "focusState": "RESTING",
-      "activityScore": 0.307,
+      "activityScore": 0.305,
       "questSource": "none",
       "quests": []
     },
@@ -606,7 +606,7 @@
       "updatedAt": "2026-09-01T13:33:51Z",
       "pushedAt": "2026-09-02T19:33:35Z",
       "focusState": "RESTING",
-      "activityScore": 0.521,
+      "activityScore": 0.519,
       "questSource": "issues",
       "quests": [
         {
@@ -645,7 +645,7 @@
       "updatedAt": "2026-07-22T13:05:50Z",
       "pushedAt": "2026-07-22T13:04:13Z",
       "focusState": "RESTING",
-      "activityScore": 0.395,
+      "activityScore": 0.393,
       "questSource": "none",
       "quests": []
     },
@@ -678,7 +678,7 @@
       "updatedAt": "2026-01-06T19:20:23Z",
       "pushedAt": "2026-01-06T19:20:19Z",
       "focusState": "RESTING",
-      "activityScore": 0.018,
+      "activityScore": 0.016,
       "questSource": "none",
       "quests": []
     },
@@ -711,7 +711,7 @@
       "updatedAt": "2026-07-22T13:09:52Z",
       "pushedAt": "2026-07-22T13:07:09Z",
       "focusState": "RESTING",
-      "activityScore": 0.395,
+      "activityScore": 0.393,
       "questSource": "none",
       "quests": []
     },
@@ -746,7 +746,7 @@
       "updatedAt": "2026-02-12T12:47:12Z",
       "pushedAt": "2026-02-12T12:47:08Z",
       "focusState": "RESTING",
-      "activityScore": 0.133,
+      "activityScore": 0.131,
       "questSource": "none",
       "quests": []
     },
@@ -781,7 +781,7 @@
       "updatedAt": "2026-02-11T10:52:41Z",
       "pushedAt": "2026-01-24T16:19:35Z",
       "focusState": "RESTING",
-      "activityScore": 0.097,
+      "activityScore": 0.095,
       "questSource": "issues",
       "quests": [
         {
@@ -856,7 +856,7 @@
       "updatedAt": "2026-02-13T14:54:54Z",
       "pushedAt": "2026-02-09T15:34:26Z",
       "focusState": "RESTING",
-      "activityScore": 0.083,
+      "activityScore": 0.081,
       "questSource": "none",
       "quests": []
     },
@@ -922,7 +922,7 @@
       "updatedAt": "2026-07-22T13:42:14Z",
       "pushedAt": "2026-07-22T13:40:09Z",
       "focusState": "RESTING",
-      "activityScore": 0.395,
+      "activityScore": 0.393,
       "questSource": "none",
       "quests": []
     },
@@ -957,7 +957,7 @@
       "updatedAt": "2026-06-03T10:29:54Z",
       "pushedAt": "2026-06-03T10:29:50Z",
       "focusState": "RESTING",
-      "activityScore": 0.301,
+      "activityScore": 0.299,
       "questSource": "none",
       "quests": []
     },
@@ -1026,7 +1026,7 @@
       "updatedAt": "2026-07-22T13:08:49Z",
       "pushedAt": "2026-07-22T13:06:28Z",
       "focusState": "RESTING",
-      "activityScore": 0.395,
+      "activityScore": 0.393,
       "questSource": "none",
       "quests": []
     },
@@ -1044,7 +1044,7 @@
       "forks": 0,
       "watchers": 0,
       "openIssues": 3,
-      "sizeKb": 1375,
+      "sizeKb": 1376,
       "closedIssuesRecent": 0,
       "releaseCount": 0,
       "latestReleaseAt": null,
@@ -1059,7 +1059,7 @@
       "isFork": false,
       "createdAt": "2026-05-20T20:47:37Z",
       "updatedAt": "2026-10-22T08:42:22Z",
-      "pushedAt": "2026-12-28T09:37:29Z",
+      "pushedAt": "2026-12-29T09:20:59Z",
       "focusState": "NOW",
       "activityScore": 0.7,
       "questSource": "issues",
@@ -1109,7 +1109,7 @@
       "updatedAt": "2026-05-01T23:50:18Z",
       "pushedAt": "2026-03-13T16:04:22Z",
       "focusState": "RESTING",
-      "activityScore": 0.144,
+      "activityScore": 0.142,
       "questSource": "none",
       "quests": []
     },
@@ -1127,14 +1127,14 @@
       "forks": 0,
       "watchers": 0,
       "openIssues": 4,
-      "sizeKb": 717461,
+      "sizeKb": 717717,
       "closedIssuesRecent": 0,
       "releaseCount": 0,
       "latestReleaseAt": null,
       "openPRs": 1,
       "languageMix": {
-        "TypeScript": 0.69,
-        "PLpgSQL": 0.11,
+        "TypeScript": 0.64,
+        "PLpgSQL": 0.17,
         "Python": 0.06
       },
       "hasDocs": true,
@@ -1142,9 +1142,9 @@
       "isFork": false,
       "createdAt": "2026-03-13T09:11:26Z",
       "updatedAt": "2026-08-18T01:23:20Z",
-      "pushedAt": "2026-12-07T17:21:28Z",
-      "focusState": "NEXT",
-      "activityScore": 0.66,
+      "pushedAt": "2026-12-29T02:08:00Z",
+      "focusState": "NOW",
+      "activityScore": 0.699,
       "questSource": "issues",
       "quests": [
         {
@@ -1296,7 +1296,7 @@
       "updatedAt": "2026-08-10T12:40:15Z",
       "pushedAt": "2026-12-07T16:14:35Z",
       "focusState": "NEXT",
-      "activityScore": 0.66,
+      "activityScore": 0.658,
       "questSource": "none",
       "quests": []
     },
@@ -1331,7 +1331,7 @@
       "updatedAt": "2026-02-11T10:47:41Z",
       "pushedAt": "2026-02-11T10:47:15Z",
       "focusState": "RESTING",
-      "activityScore": 0.086,
+      "activityScore": 0.084,
       "questSource": "none",
       "quests": []
     },
@@ -1383,12 +1383,12 @@
       "stars": 2,
       "forks": 40,
       "watchers": 2,
-      "openIssues": 85,
+      "openIssues": 84,
       "sizeKb": 66082,
       "closedIssuesRecent": 0,
       "releaseCount": 0,
       "latestReleaseAt": null,
-      "openPRs": 59,
+      "openPRs": 58,
       "languageMix": {
         "Python": 0.55,
         "HTML": 0.28,
@@ -1401,7 +1401,7 @@
       "updatedAt": "2026-12-23T04:26:44Z",
       "pushedAt": "2026-12-26T00:20:20Z",
       "focusState": "NOW",
-      "activityScore": 0.94,
+      "activityScore": 0.938,
       "questSource": "issues",
       "quests": [
         {
@@ -1484,7 +1484,7 @@
       "updatedAt": "2026-04-03T22:29:11Z",
       "pushedAt": "2026-04-03T00:36:51Z",
       "focusState": "RESTING",
-      "activityScore": 0.183,
+      "activityScore": 0.181,
       "questSource": "issues",
       "quests": [
         {
@@ -1516,7 +1516,7 @@
       "forks": 2,
       "watchers": 6,
       "openIssues": 41,
-      "sizeKb": 188772,
+      "sizeKb": 188805,
       "closedIssuesRecent": 0,
       "releaseCount": 0,
       "latestReleaseAt": null,
@@ -1531,9 +1531,9 @@
       "isFork": false,
       "createdAt": "2026-04-08T23:13:05Z",
       "updatedAt": "2026-12-10T08:41:58Z",
-      "pushedAt": "2026-12-28T13:44:11Z",
+      "pushedAt": "2026-12-28T19:56:03Z",
       "focusState": "NOW",
-      "activityScore": 0.843,
+      "activityScore": 0.842,
       "questSource": "none",
       "quests": []
     },
@@ -1599,7 +1599,7 @@
       "updatedAt": "2026-02-11T10:52:49Z",
       "pushedAt": "2026-02-02T15:04:54Z",
       "focusState": "RESTING",
-      "activityScore": 0.069,
+      "activityScore": 0.067,
       "questSource": "none",
       "quests": []
     },
@@ -1634,7 +1634,7 @@
       "updatedAt": "2026-02-25T11:01:54Z",
       "pushedAt": "2026-02-25T11:01:38Z",
       "focusState": "RESTING",
-      "activityScore": 0.113,
+      "activityScore": 0.111,
       "questSource": "none",
       "quests": []
     },
@@ -1669,7 +1669,7 @@
       "updatedAt": "2026-12-06T16:11:28Z",
       "pushedAt": "2026-12-24T09:25:39Z",
       "focusState": "NOW",
-      "activityScore": 0.692,
+      "activityScore": 0.69,
       "questSource": "none",
       "quests": []
     },
@@ -1745,7 +1745,7 @@
       "updatedAt": "2026-07-22T13:15:06Z",
       "pushedAt": "2026-07-22T13:10:14Z",
       "focusState": "RESTING",
-      "activityScore": 0.395,
+      "activityScore": 0.393,
       "questSource": "none",
       "quests": []
     },
@@ -1778,7 +1778,7 @@
       "updatedAt": "2026-07-22T13:14:35Z",
       "pushedAt": "2026-07-22T13:11:44Z",
       "focusState": "RESTING",
-      "activityScore": 0.395,
+      "activityScore": 0.393,
       "questSource": "none",
       "quests": []
     },
@@ -1813,7 +1813,7 @@
       "updatedAt": "2026-11-03T18:25:01Z",
       "pushedAt": "2026-11-03T18:24:56Z",
       "focusState": "RESTING",
-      "activityScore": 0.595,
+      "activityScore": 0.593,
       "questSource": "none",
       "quests": []
     },
@@ -1889,7 +1889,7 @@
       "updatedAt": "2026-05-14T08:35:42Z",
       "pushedAt": "2026-05-14T08:35:38Z",
       "focusState": "RESTING",
-      "activityScore": 0.262,
+      "activityScore": 0.26,
       "questSource": "none",
       "quests": []
     },
@@ -1924,7 +1924,7 @@
       "updatedAt": "2026-10-10T17:14:14Z",
       "pushedAt": "2026-12-24T09:25:43Z",
       "focusState": "NOW",
-      "activityScore": 0.692,
+      "activityScore": 0.69,
       "questSource": "none",
       "quests": []
     },
@@ -1959,7 +1959,7 @@
       "updatedAt": "2026-02-25T08:18:57Z",
       "pushedAt": "2026-02-25T08:18:53Z",
       "focusState": "RESTING",
-      "activityScore": 0.113,
+      "activityScore": 0.111,
       "questSource": "none",
       "quests": []
     },
@@ -2028,7 +2028,7 @@
       "updatedAt": "2026-07-08T07:43:20Z",
       "pushedAt": "2026-07-08T07:43:15Z",
       "focusState": "RESTING",
-      "activityScore": 0.368,
+      "activityScore": 0.366,
       "questSource": "none",
       "quests": []
     },
@@ -2061,7 +2061,7 @@
       "updatedAt": "2026-07-19T15:53:30Z",
       "pushedAt": "2026-12-04T19:47:40Z",
       "focusState": "NEXT",
-      "activityScore": 0.654,
+      "activityScore": 0.653,
       "questSource": "none",
       "quests": []
     },
@@ -2102,7 +2102,7 @@
       "updatedAt": "2026-09-14T21:31:01Z",
       "pushedAt": "2026-07-22T13:11:32Z",
       "focusState": "RESTING",
-      "activityScore": 0.5,
+      "activityScore": 0.498,
       "questSource": "none",
       "quests": []
     },
@@ -2120,7 +2120,7 @@
       "forks": 0,
       "watchers": 0,
       "openIssues": 0,
-      "sizeKb": 360,
+      "sizeKb": 362,
       "closedIssuesRecent": 0,
       "releaseCount": 0,
       "latestReleaseAt": null,
@@ -2135,7 +2135,7 @@
       "isFork": false,
       "createdAt": "2026-07-11T22:53:38Z",
       "updatedAt": "2026-11-12T14:27:17Z",
-      "pushedAt": "2026-12-27T11:30:23Z",
+      "pushedAt": "2026-12-28T13:47:28Z",
       "focusState": "NOW",
       "activityScore": 0.698,
       "questSource": "tracker",
@@ -2224,7 +2224,7 @@
       "updatedAt": "2026-07-22T13:07:11Z",
       "pushedAt": "2026-07-22T13:01:21Z",
       "focusState": "RESTING",
-      "activityScore": 0.395,
+      "activityScore": 0.393,
       "questSource": "issues",
       "quests": [
         {
@@ -2297,7 +2297,7 @@
       "updatedAt": "2026-07-22T13:13:58Z",
       "pushedAt": "2026-07-22T13:12:15Z",
       "focusState": "RESTING",
-      "activityScore": 0.395,
+      "activityScore": 0.393,
       "questSource": "none",
       "quests": []
     },
@@ -2339,7 +2339,7 @@
       "updatedAt": "2026-09-14T21:29:11Z",
       "pushedAt": "2026-06-06T14:07:12Z",
       "focusState": "RESTING",
-      "activityScore": 0.434,
+      "activityScore": 0.432,
       "questSource": "none",
       "quests": []
     },
@@ -2441,7 +2441,7 @@
       "updatedAt": "2026-07-22T13:17:18Z",
       "pushedAt": "2026-07-22T13:12:32Z",
       "focusState": "RESTING",
-      "activityScore": 0.395,
+      "activityScore": 0.393,
       "questSource": "none",
       "quests": []
     },
@@ -2555,9 +2555,9 @@
         "projection-mapping",
         "projection-mapping-studio"
       ],
-      "stars": 0,
+      "stars": 1,
       "forks": 0,
-      "watchers": 0,
+      "watchers": 1,
       "openIssues": 0,
       "sizeKb": 11541,
       "closedIssuesRecent": 0,
@@ -2573,10 +2573,10 @@
       "archived": false,
       "isFork": false,
       "createdAt": "2026-10-15T18:02:25Z",
-      "updatedAt": "2026-10-19T12:02:45Z",
+      "updatedAt": "2026-12-28T16:26:45Z",
       "pushedAt": "2026-12-27T23:11:12Z",
       "focusState": "NOW",
-      "activityScore": 0.699,
+      "activityScore": 0.742,
       "questSource": "none",
       "quests": []
     },
@@ -2607,7 +2607,7 @@
       "updatedAt": "2026-12-13T01:19:27Z",
       "pushedAt": "2026-12-13T01:19:27Z",
       "focusState": "NEXT",
-      "activityScore": 0.67,
+      "activityScore": 0.668,
       "questSource": "none",
       "quests": []
     },
@@ -2642,7 +2642,7 @@
       "updatedAt": "2026-06-03T09:23:42Z",
       "pushedAt": "2026-06-03T09:23:38Z",
       "focusState": "RESTING",
-      "activityScore": 0.301,
+      "activityScore": 0.299,
       "questSource": "none",
       "quests": []
     },
@@ -2677,7 +2677,7 @@
       "updatedAt": "2026-06-03T10:30:19Z",
       "pushedAt": "2026-06-03T10:30:12Z",
       "focusState": "RESTING",
-      "activityScore": 0.301,
+      "activityScore": 0.299,
       "questSource": "none",
       "quests": []
     },
@@ -2710,7 +2710,7 @@
       "updatedAt": "2026-10-07T12:04:18Z",
       "pushedAt": "2026-12-07T07:25:36Z",
       "focusState": "NEXT",
-      "activityScore": 0.659,
+      "activityScore": 0.657,
       "questSource": "none",
       "quests": []
     },
@@ -2774,7 +2774,7 @@
       "updatedAt": "2026-06-03T10:30:31Z",
       "pushedAt": "2026-06-03T10:30:25Z",
       "focusState": "RESTING",
-      "activityScore": 0.301,
+      "activityScore": 0.299,
       "questSource": "none",
       "quests": []
     },
@@ -2815,7 +2815,7 @@
       "updatedAt": "2026-02-25T02:49:34Z",
       "pushedAt": "2026-02-25T02:49:31Z",
       "focusState": "RESTING",
-      "activityScore": 0.112,
+      "activityScore": 0.11,
       "questSource": "none",
       "quests": []
     },
@@ -2965,7 +2965,7 @@
       "updatedAt": "2026-07-22T13:32:26Z",
       "pushedAt": "2026-07-22T13:30:54Z",
       "focusState": "RESTING",
-      "activityScore": 0.395,
+      "activityScore": 0.393,
       "questSource": "none",
       "quests": []
     },
@@ -3000,7 +3000,7 @@
       "updatedAt": "2026-07-19T15:53:48Z",
       "pushedAt": "2026-12-06T22:44:55Z",
       "focusState": "NEXT",
-      "activityScore": 0.659,
+      "activityScore": 0.657,
       "questSource": "none",
       "quests": []
     },
@@ -3035,7 +3035,7 @@
       "updatedAt": "2026-07-18T17:50:33Z",
       "pushedAt": "2026-12-06T16:13:35Z",
       "focusState": "NEXT",
-      "activityScore": 0.658,
+      "activityScore": 0.656,
       "questSource": "none",
       "quests": []
     },
@@ -3068,7 +3068,7 @@
       "updatedAt": "2026-11-20T21:02:30Z",
       "pushedAt": "2026-11-20T21:16:28Z",
       "focusState": "RESTING",
-      "activityScore": 0.628,
+      "activityScore": 0.626,
       "questSource": "none",
       "quests": []
     },
@@ -3144,7 +3144,7 @@
       "updatedAt": "2026-07-18T16:23:28Z",
       "pushedAt": "2026-07-18T16:23:25Z",
       "focusState": "RESTING",
-      "activityScore": 0.388,
+      "activityScore": 0.386,
       "questSource": "issues",
       "quests": [
         {
@@ -3227,7 +3227,7 @@
       "updatedAt": "2025-10-31T16:03:26Z",
       "pushedAt": "2026-07-22T13:12:44Z",
       "focusState": "RESTING",
-      "activityScore": 0.395,
+      "activityScore": 0.393,
       "questSource": "none",
       "quests": []
     },
@@ -3328,7 +3328,7 @@
       "updatedAt": "2026-08-13T00:45:28Z",
       "pushedAt": "2026-08-13T00:45:25Z",
       "focusState": "RESTING",
-      "activityScore": 0.436,
+      "activityScore": 0.434,
       "questSource": "none",
       "quests": []
     },
@@ -3397,7 +3397,7 @@
       "updatedAt": "2026-12-27T23:47:26Z",
       "pushedAt": "2026-12-27T23:40:43Z",
       "focusState": "NOW",
-      "activityScore": 0.699,
+      "activityScore": 0.697,
       "questSource": "issues",
       "quests": [
         {
